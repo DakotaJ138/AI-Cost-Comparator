@@ -1,11 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>My First Webpage</title>
+    <title>AI comparitor tool</title>
 </head>
+
 <body>
-    <h1>Welcome to My Website</h1>
-    <p>This is a basic HTML paragraph.</p>
+    <h1>Welcome to AI cost comparitor</h1>
+    <p>This is the field where you will put your prompt.</p>
+
+    <div>
+        <form>
+            <fieldset style="margin-bottom: 10px;">
+                <p>Insert prompt here:</p>
+                <textarea name="promptInput" id="promptInput" placeholder="Insert prompt here" required>Prompt Text</textarea>
+                <p>Expected output tokens:</p>
+                <input type="number" id="outputTokens" value="0" required>
+            </fieldset>
+            <input type="submit"  value="Compare!" />
+        </form>
+    </div>
+
 </body>
+
 </html>
